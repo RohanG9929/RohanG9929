@@ -6,13 +6,18 @@ Senior R&D Engineer at [Eyebot](https://eyebot.co) in Boston. I work on computer
 
 ## What I work on
 
-Computer vision, optics and calibration for self-service eye exams: finding faces and eyes, scanning eyes and lenses, and turning images into accurate measurements.
+**Techniques**
 
-- **Computer vision:** object detection, segmentation, face and eye tracking, stereo depth, 3D localization, image processing
-- **Machine learning:** neural-network calibration models, regression, confidence scoring, model evaluation
-- **Optics and imaging:** infrared imaging, autofocus, camera and lens calibration, optical metrology
-- **Robotics and embedded:** closed-loop motor control, sensor integration, firmware, edge computing
-- **Testing and data:** simulation, automated testing, statistical analysis, accuracy and repeatability studies
+- **Computer vision:** image segmentation, feature and object detection, tracking, stereo depth, camera calibration, homography
+- **Machine learning:** neural networks, transformers, regression, model evaluation
+- **Signal and data analysis:** signal processing, curve fitting, statistical analysis
+- **Embedded and robotics:** motor control, sensor integration, firmware, edge computing
+
+**At Eyebot**
+
+- Cameras and optics for eye scans and lens scans
+- Face and eye tracking
+- Calibration and testing of kiosk hardware
 
 ## Open source
 
