@@ -1,19 +1,18 @@
 # Rohan Gangakhedkar
 
-Senior R&D Engineer at [Eyebot](https://eyebot.co) in Boston. I build the measurement systems inside a self-service eye exam kiosk: computer vision, optics, calibration and the software that runs it all on real hardware.
+Senior R&D Engineer at [Eyebot](https://eyebot.co) in Boston. I work on computer vision, optics and the software that connects them to real hardware.
 
 [Portfolio](https://rohang9929.github.io) · [Résumé](https://rohang9929.github.io/resume/) · [LinkedIn](https://www.linkedin.com/in/rohan-gangakhedkar/) · [rohang9929@gmail.com](mailto:rohang9929@gmail.com)
 
 ## What I work on
 
-Most of my work is in private company repos, so here is the short version:
+Computer vision, optics and calibration for self-service eye exams: finding faces and eyes, scanning eyes and lenses, and turning images into accurate measurements.
 
-- **Eyescanner:** measures a prescription from infrared images of the eyes. I rewrote its software from the ground up in 2026, including autofocus, pupil finding, calibration and confidence scoring.
-- **Lensometer:** reads the prescription from a pair of glasses, including bifocals and progressives. I built the first version and the one kiosks run today.
-- **Pupillary distance and face tracking:** stereo depth cameras find a face in 3D, drive motors to line the optics up with the eyes, and measure the distance between the pupils.
-- **Calibration and factory testing:** the desktop app and cloud code that calibrate, set up and check a kiosk before it leaves the building, plus a simulator that tests the app without any hardware.
-- **Devices and firmware:** motor control over RS-485, STM32 firmware, and the services that run on each kiosk's Raspberry Pi and Jetson computers.
-- **Validation:** repeatability tests and the analysis behind clinical accuracy studies.
+- **Computer vision:** object detection, segmentation, face and eye tracking, stereo depth, 3D localization, image processing
+- **Machine learning:** neural-network calibration models, regression, confidence scoring, model evaluation
+- **Optics and imaging:** infrared imaging, autofocus, camera and lens calibration, optical metrology
+- **Robotics and embedded:** closed-loop motor control, sensor integration, firmware, edge computing
+- **Testing and data:** simulation, automated testing, statistical analysis, accuracy and repeatability studies
 
 ## Open source
 
