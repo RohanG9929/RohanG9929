@@ -8,10 +8,12 @@ Senior R&D Engineer at [Eyebot](https://eyebot.co) in Boston. I build the measur
 
 Most of my work is in private company repos, so here is the short version:
 
-- **Eyescanner:** measures a prescription from infrared images of the eyes. I rewrote its software from the ground up this year.
+- **Eyescanner:** measures a prescription from infrared images of the eyes. I rewrote its software from the ground up in 2026, including autofocus, pupil finding, calibration and confidence scoring.
 - **Lensometer:** reads the prescription from a pair of glasses, including bifocals and progressives. I built the first version and the one kiosks run today.
-- **Pupillary distance and face tracking:** stereo depth cameras find a face in 3D and drive motors to line the optics up with the eyes.
-- **Calibration and factory testing:** the tools that calibrate, set up and check a kiosk before it leaves the building.
+- **Pupillary distance and face tracking:** stereo depth cameras find a face in 3D, drive motors to line the optics up with the eyes, and measure the distance between the pupils.
+- **Calibration and factory testing:** the desktop app and cloud code that calibrate, set up and check a kiosk before it leaves the building, plus a simulator that tests the app without any hardware.
+- **Devices and firmware:** motor control over RS-485, STM32 firmware, and the services that run on each kiosk's Raspberry Pi and Jetson computers.
+- **Validation:** repeatability tests and the analysis behind clinical accuracy studies.
 
 ## Open source
 
@@ -22,4 +24,4 @@ My [older projects](https://rohang9929.github.io/projects/) cover robotics and c
 
 ## Tools
 
-Python, Swift, C · OpenCV, PyTorch, TensorFlow · NVIDIA Jetson, Raspberry Pi, Luxonis OAK-D, STM32 · Google Cloud, Git
+Python, C, C++, Swift, JavaScript · OpenCV, PyTorch, TensorFlow, scikit-learn · NVIDIA Jetson, Raspberry Pi, Luxonis OAK-D, STM32 · Google Cloud, GitHub Actions, Linux, Git
