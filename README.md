@@ -6,18 +6,11 @@ Senior R&D Engineer at [Eyebot](https://eyebot.co) in Boston. I work on computer
 
 ## What I work on
 
-**Techniques**
-
 - **Computer vision:** image segmentation, feature and object detection, tracking, stereo depth, camera calibration, homography
 - **Machine learning:** neural networks, transformers, regression, model evaluation
 - **Signal and data analysis:** signal processing, curve fitting, statistical analysis
 - **Embedded and robotics:** motor control, sensor integration, firmware, edge computing
-
-**At Eyebot**
-
-- Cameras and optics for eye scans and lens scans
-- Face and eye tracking
-- Calibration and testing of kiosk hardware
+- **Optics:** cameras and lighting for eye scans and lens scans
 
 ## Open source
 
