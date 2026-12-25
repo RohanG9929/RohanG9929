@@ -1,29 +1,25 @@
+# Rohan Gangakhedkar
 
-# Hi there, I am Rohan! 👋
+Senior R&D Engineer at [Eyebot](https://eyebot.co) in Boston. I build the measurement systems inside a self-service eye exam kiosk: computer vision, optics, calibration and the software that runs it all on real hardware.
 
-## About me 🏝️
-I am currently a fresh Master's graduate from New York University (NYU) in Mechatronics and Robotics. I have a passion for everything robotics and tech, and love diving into new and challenging problems. At present I am looking to meaningfully contribute to the rapidly growing robotics industry in the USA with a role in the tech industry. Please take the time to check out my portfolio website [here](https://rohang9929.github.io).
+[Portfolio](https://rohang9929.github.io) · [Résumé](https://rohang9929.github.io/resume/) · [LinkedIn](https://www.linkedin.com/in/rohan-gangakhedkar/) · [rohang9929@gmail.com](mailto:rohang9929@gmail.com)
 
-## Summary 🚀
-* 🤖 Currently working on my Masters Project: a Mobile 3D printing system.
-* 🔭 Seeking fulltime work in the tech industry!
-* 🐍 Skilled in Python, C++, Machine Learning, Circuit Design and PCB developement.
-* 🌱 My Portfolio: https://rohang9929.github.io
-* 📬 How to reach me: [LinkedIn](https://www.linkedin.com/in/rohan-gangakhedkar/), Email: rohang9929@gmail.com
+## What I work on
 
+Most of my work is in private company repos, so here is the short version:
 
-<!--
-**RohanG9929/RohanG9929** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Eyescanner:** measures a prescription from infrared images of the eyes. I rewrote its software from the ground up this year.
+- **Lensometer:** reads the prescription from a pair of glasses, including bifocals and progressives. I built the first version and the one kiosks run today.
+- **Pupillary distance and face tracking:** stereo depth cameras find a face in 3D and drive motors to line the optics up with the eyes.
+- **Calibration and factory testing:** the tools that calibrate, set up and check a kiosk before it leaves the building.
 
-Here are some ideas to get you started:
+## Open source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [**Paper Plane**](https://github.com/RohanG9929/paper-plane): a macOS app that plays almost any video on an AirPlay TV, including MKVs and web video. Swift, GPL-3.0.
+- [**LoFTR in TensorFlow**](https://github.com/RohanG9929/LoFTR-in-Tensorflow): a reimplementation of the LoFTR image feature matcher, originally in PyTorch.
 
+My [older projects](https://rohang9929.github.io/projects/) cover robotics and controls from my master's at NYU: a quadrotor flip with iLQR, Q-learning, image stitching and a robotic gripper.
+
+## Tools
+
+Python, Swift, C · OpenCV, PyTorch, TensorFlow · NVIDIA Jetson, Raspberry Pi, Luxonis OAK-D, STM32 · Google Cloud, Git
