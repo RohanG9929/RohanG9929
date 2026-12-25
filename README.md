@@ -28,4 +28,4 @@ My [older projects](https://rohang9929.github.io/projects/) cover robotics and c
 
 ## Tools
 
-Python, C, C++, Swift, JavaScript · OpenCV, PyTorch, TensorFlow, scikit-learn · NVIDIA Jetson, Raspberry Pi, Luxonis OAK-D, STM32 · Google Cloud, GitHub Actions, Linux, Git
+Python, C · OpenCV, PyTorch, TensorFlow, scikit-learn · NVIDIA Jetson, Raspberry Pi, Luxonis OAK-D, STM32 · Google Cloud, GitHub Actions, Linux, Git
